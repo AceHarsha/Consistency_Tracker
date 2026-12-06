@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="256" y1="120" x2="256" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bgGrad)" />
+  <!-- Sprout stem -->
+  <path d="M256 146 C256 112 256 96 256 88" stroke="#FBBF24" stroke-width="16" stroke-linecap="round" />
+  <path d="M256 108 C228 84 196 90 198 118 C200 138 232 138 256 116 Z" fill="#FDE68A" />
+  <path d="M256 102 C286 76 318 84 316 112 C314 134 282 132 256 112 Z" fill="#F59E0B" />
+  <!-- Mascot body -->
+  <ellipse cx="256" cy="292" rx="146" ry="136" fill="url(#bodyGrad)" />
+  <!-- Rosy cheeks -->
+  <ellipse cx="168" cy="306" rx="22" ry="14" fill="#FDA4AF" opacity="0.7" />
+  <ellipse cx="344" cy="306" rx="22" ry="14" fill="#FDA4AF" opacity="0.7" />
+  <!-- Happy eyes -->
+  <path d="M188 266 Q204 246 220 266" stroke="#1E293B" stroke-width="14" stroke-linecap="round" fill="none" />
+  <path d="M292 266 Q308 246 324 266" stroke="#1E293B" stroke-width="14" stroke-linecap="round" fill="none" />
+  <!-- Smile -->
+  <path d="M226 316 Q256 346 286 316" stroke="#1E293B" stroke-width="14" stroke-linecap="round" fill="none" />
+  <!-- Mini check badge -->
+  <circle cx="378" cy="378" r="56" fill="#F97316" stroke="#FFFDF9" stroke-width="12" />
+  <path d="M354 378 L371 395 L404 360" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>
